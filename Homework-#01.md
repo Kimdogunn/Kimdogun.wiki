@@ -23,7 +23,7 @@
 7. 지오래퍼런스를 통하여 부산 경계면을 기준으로 gcp 10개를 찍었습니다.
 ![image](https://github.com/Kimdogunn/Kimdogun/assets/144185844/91633c1c-2620-4a0e-9219-6eee567cda46)
 
-8. 지오래퍼런싱을 한 결과입니다.
+8. 지리참조자에서 지오래퍼런싱을 한 결과입니다.
 ![image](https://github.com/Kimdogunn/Kimdogun/assets/144185844/badca676-b4e3-4ac6-917d-f8ac7c651d01)
 
 9. 투명도를 낮추어서 실제 지도와 조정된 gcp가 얼마나 차이나는지 비교합니다.
