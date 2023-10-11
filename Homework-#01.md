@@ -27,9 +27,9 @@
 ![image](https://github.com/Kimdogunn/Kimdogun/assets/144185844/badca676-b4e3-4ac6-917d-f8ac7c651d01)
 
 9. 투명도를 낮추어서 실제 지도와 조정된 gcp가 얼마나 차이나는지 비교합니다.
-비교를 하면 사진에서 보이듯이 경계면에서 차이가 나는 것을 볼 수 있습니다.
 ![image](https://github.com/Kimdogunn/Kimdogun/assets/144185844/87f21eb3-ae1e-47bb-bb29-75a4a001f857)
 
+비교를 하면 사진에서 보이듯이 경계면에서 차이가 나는 것을 볼 수 있습니다.
 차이가 나는 원인으로는 gcp를 찍을때 아무리 정밀하게 할려고 해도 지도와 이미지가 다르기 때문에 똑같은 위치에 찍지 못하여서 발생한 것으로 볼 수 있습니다.
 
 
