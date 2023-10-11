@@ -5,7 +5,6 @@
 ![image](https://github.com/Kimdogunn/Kimdogun/assets/144185844/f3f6d9f1-2bb4-414d-bbec-1ffbe45e1d05)
 
 3. 공공데이터 포탈에서 부산 종합병원현황 테이블 자료를 다운받았습니다.
-공공데이터 포탈에서 부산 종합병원현황을 다운받았습니다.
 ![image](https://github.com/Kimdogunn/Kimdogun/assets/144185844/9fbf0439-1349-4cab-90ef-93746db20bc2)
 
 4. 부산 종합병원현황 데이터를 레이어에 추가합니다.
